@@ -1,0 +1,95 @@
+.navbar {
+  background-color: #12385c;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  color: #ffffff;
+  font-size: 26px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.navbar p {
+  color: #ffffff;
+  font-size: 14px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.navbar .nav-link {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0 15px;
+}
+
+.drawer-body {
+  display: flex;
+  align-items: center;
+  margin-left: auto; /* Pushes the nav links to the far right corner */
+  padding-left: 0;
+}
+
+.navbar .nav-link {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0 12px;
+}
+
+.navbar .nav-link:last-child {
+  margin-right: 0; /* Aligns "Contact" flush with the right padding */
+}
+
+
+.hero-content{
+    text-align: center;
+    padding: 100px 20px;
+    background-image: linear-gradient(rgba(10,35,65,0.8), rgba(10,35,65,0.8)), url('images/sunbeam.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+.courses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.5rem;
+  padding: 3rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.courses h3 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+.courses p {
+  width: 100%;
+  text-align: center;
+}
+
+.admission{
+    background-color: #bed1e1;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    
+}
+
+.form{
+    display: flex;
+    align-items: center;
+}
+
+.footer{
+    background-color: #12385c;
+    color: #ffff;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}

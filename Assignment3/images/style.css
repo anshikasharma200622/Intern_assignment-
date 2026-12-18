@@ -1,0 +1,128 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar Styles */
+.navbar {
+  background-color: #163a5f; /* Dark Navy Blue */
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-circle {
+  background-color: #f4b427; /* Golden Yellow */
+  color: #163a5f;
+  font-weight: bold;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brand-text h1 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.brand-text p {
+  font-size: 11px;
+  color: #d1dce5;
+  margin-top: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f4b427;
+}
+
+/* Hero Section Styles */
+.hero {
+  flex: 1;
+  background-image: 
+    linear-gradient(rgba(18, 43, 68, 0.78), rgba(18, 43, 68, 0.78)),
+    url('https://unsplash.com');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 100px 20px;
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero-content h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #e6ecf2;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: #f4b427;
+  color: #163a5f;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 26px;
+  border-radius: 5px;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #e0a11b;
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #163a5f;
+  color: #d1dce5;
+  text-align: center;
+  padding: 15px 20px;
+  font-size: 13px;
+}

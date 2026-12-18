@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar md:navbar-expand bg-1 fg-2" style =display:flex;justify-content:center;padding:12px 0;">
+        <div class="container-fluid">
+            <img src="images/logo.jpg" alt="logo"width="100px";height="50px"> 
+            <div>
+                <h2>Sunbeam Infotech</h2>
+                <p>Empowering careers through Technology</p>
+            </div> 
+            <div class ="drawer-body">
+                <ul class="navbar-nav me-auto mb-2:mb-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href= #>Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href= #>Admission</a></li>
+                    <li class="nav-item"><a class="nav-link" href= #>Contact</a></li>
+                </ul>
+            </div>  
+            </dialog>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to Sunbeam Infotech</h1>
+            <p>Build Your future with quality education, expert faculty, industry-oriented training and excellent carrer opportunities</p>
+            <input type="button" value="Apply For Admission" style="background: orange; color:black; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px;"/>
+        </div>
+    </section>
+
+    <section class="courses" id="courses">
+        <h3>Our Courses</h3>
+        <p>Explore our professional training programs and career-oriented courses.</p>
+        <a href="#" class="card hover-lift text-decoration-none" style="max-width: 20rem;">
+            <div class="card-body">
+                <h2 class="card-title">💻</h2>
+                <h5>
+                    CDAC Courses
+                </h5>
+                <p>Professional postgraduate diploma programs designed to
+                    develop advanced IT skills and prepare students for
+                    careers in the software industry.</p>
+                    <!-- <hr style="color:yellow"> -->
+                <!-- <p class="card-text mb-0">This card lifts on hover and keyboard focus.</p> -->
+            </div>
+        </a>
+        <a href="#" class="card hover-lift text-decoration-none" style="max-width: 20rem;">
+            <div class="card-body">
+                <h2 class="card-title">🎓</h2>
+                <h5>
+                    Internship Courses
+                </h5>
+                    <p>Gain practical industry experience through hands-on
+                    projects, technical training and real-world application
+                    development.</p>
+                    <!-- <hr style="color:yellow"> -->
+                <!-- <p class="card-text mb-0">This card lifts on hover and keyboard focus.</p> -->
+            </div>
+        </a>
+
+        <a href="#" class="card hover-lift text-decoration-none" style="max-width: 20rem;">
+            <div class="card-body">
+                <h2 class="card-title">📚</h2>
+                <h5>
+                    Internship Courses
+                </h5>
+                    <p>Learn specific technologies and programming skills
+                    through short-term, focused training programs designed
+                    for professional development.</p>
+                    <!-- <hr style="color:yellow"> -->
+                <!-- <p class="card-text mb-0">This card lifts on hover and keyboard focus.</p> -->
+            </div>
+        </a>
+    </section>
+    <section class="admission" id="admission">
+        <h2 style="text-align: center;">Admission Enquiry</h2>
+        <p style="text-align: center;">Fill out the form below to enquire about admissions.</p>
+        <div class="form" style="display:flex; justify-content:center;">
+            <form style="color:  #12385c ;background-color:white; padding:20px; align-items:center; border-radius: 10px; width: 25%; border-color: black;">
+                <div>
+                    <label for="name" style="text-align: left;"><strong>Full Name</strong></label>
+                    <br>
+                    <input type="text" name="name" placeholder="Enter your full name"/ style="width: 100%;">
+                </div>
+                <div>
+                    <label for="name"><strong>Email Address</strong></label>
+                    <br>
+                    <input type="email" name="email" placeholder="Enter your email"/ style="width: 100%;">
+                </div>
+                <div>
+                    <label for="name"><strong>Phone Number</strong></label>
+                    <br>
+                    <input type="tel" name="name" placeholder="Enter your phone number"/ style="width: 100%;">
+                </div>
+                <label class="form-label" for="editableLanguage"><strong>Select Course</strong></label>
+                <div class="combobox" data-bs-toggle="combobox" data-bs-name="language" style="border:1px solid black;">
+                    <input class="form-control combobox-input" id="editableLanguage" placeholder="Choose a language"/ style="width: 100%;">
+                </div>
+                <div class="menu" aria-label="Languages">
+                    <button class="menu-item" type="button" data-bs-value="en">C++</button>
+                    <button class="menu-item" type="button" data-bs-value="fr">Java</button>
+                    <button class="menu-item" type="button" data-bs-value="ja">MERN</button>
+                    <button class="menu-item" type="button" data-bs-value="ja">AI</button>
+                </div>
+                <div>
+                    <label for="address"><strong>Address</strong></label><br>
+                    <textarea placeholder="Enter your address" style="width: 100%;"></textarea>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class = "footer">
+        <div>
+            <h4>Sunbeam Infotech</h4>
+            <p>Address: Pune, Maharashtra, India</p>
+            p>Email: info@sunbeaminfo.in</p>
+            <p>Phone: +91 20 2440 3095</p>
+            <hr>
+            <p>@ 2026 Sunbeam Infotech. All Rights Reserved.</p>
+        </div>
+    </section>
+
+</body>
+</html>
