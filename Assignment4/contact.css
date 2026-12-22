@@ -1,0 +1,220 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.bg-sunbeam {
+  background-color: #0d3b66;
+}
+
+.text-sunbeam {
+  color: #0d3b66;
+}
+
+.btn-sunbeam {
+  background-color: #0d3b66;
+  color: #fff;
+  border: none;
+}
+
+.btn-sunbeam:hover {
+  background-color: #082542;
+  color: #fff;
+}
+
+
+.navbar{
+    background: #12385c;
+    padding: 12px 0;
+}
+
+.navbar h2{
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+
+.navbar p{
+    color: #fff;
+    font-size: 14px;
+    margin: 0;
+}
+
+.navbar .nav-link{
+    color: #fff;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+
+.drawer-body {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 0;
+}
+
+.card {
+    border-radius: 8px;
+}
+
+.card form {
+    width: 100%;
+}
+
+
+/* Contact Information Cards */
+.contact-info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 18px;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eff6ff;
+    color: #2563eb;
+    border-radius: 12px;
+    font-size: 24px;
+}
+
+.contact-info-card small {
+    color: #999;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.contact-info-card h6 {
+    margin: 4px 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.contact-info-card p {
+    color: #999;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Office Hours */
+.office-hours {
+    background: linear-gradient(135deg, #2160f5, #4932d9);
+    color: white;
+    padding: 25px;
+    border-radius: 17px;
+}
+
+.office-hours h5 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    font-size: 14px;
+}
+
+.hours-row:last-child {
+    border-bottom: none;
+}
+
+/* Contact Form */
+.contact-form-card {
+    background-color: white;
+    padding: 35px;
+    border: 1px solid #eee;
+    border-radius: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.contact-form-card h4 {
+    font-weight: bold;
+    color: #172033;
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.contact-form-card .form-label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-form-card .form-control,
+.contact-form-card .form-select {
+    padding: 12px;
+    border-radius: 9px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.contact-form-card .form-control:focus,
+.contact-form-card .form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37,99,235,0.2);
+}
+
+/* Send Button */
+.send-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #2160f5, #4932d9);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    opacity: 0.9;
+}
+
+/* Privacy Text */
+.privacy-text {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-form-card {
+        padding: 20px;
+    }
+
+    .hours-row {
+        font-size: 12px;
+    }
+}
+
+
+
+.footer{
+    background-color: #12385c;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}

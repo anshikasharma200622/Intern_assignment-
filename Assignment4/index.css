@@ -1,0 +1,54 @@
+.navbar{
+    background: #12385c;
+    padding: 12px 0;
+}
+
+.navbar h2{
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+
+.navbar p{
+    color: #fff;
+    font-size: 14px;
+    margin: 0;
+}
+
+.navbar .nav-link{
+    color: #fff;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.drawer-body {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    padding-left: 750px;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 100px 20px;
+    background-image: linear-gradient(rgba(10,35,65,0.8), rgba(10,35,65,0.8)), url('images/sunbeam.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+
+.admission{
+    background-color: #bed1e1;
+    text-align: center;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.footer{
+    background-color: #12385c;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
