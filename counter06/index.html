@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter Application</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="counter-card">
+    <div class="header">
+      <svg class="calc-icon" viewBox="0 0 24 24" fill="#1565c0">
+        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 4H7V5h10v2zm-8 4H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2zm-8 4H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2zm-8 4H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2z"/>
+      </svg>
+      <h1>Counter Application</h1>
+    </div>
+
+    <div class="display-box">
+      <span id="counter-value">0</span>
+    </div>
+
+    <div class="btn-group">
+      <button id="decrement-btn">
+        <span class="btn-icon">&minus;</span> Decrement
+      </button>
+      <button id="increment-btn">
+        <span class="btn-icon">&plus;</span> Increment
+      </button>
+      <button id="reset-btn">
+        <span class="btn-icon">&#8635;</span> Reset
+      </button>
+    </div>
+  </div>
+
+  <script src="./06.js"></script>
+</body>
+</html>
